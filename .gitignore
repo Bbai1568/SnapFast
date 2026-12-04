@@ -1,0 +1,13 @@
+# 编译产物
+SnapFast.exe
+*.pdb
+
+# 本地配置
+config.ini
+log.txt
+*.log
+
+# 调试截图
+settings_shot.png
+settings_printwindow.png
+settings_look.png
